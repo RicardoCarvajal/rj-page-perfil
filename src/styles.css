@@ -77,7 +77,7 @@ footer.closing > .wrap { display: grid; gap: calc(var(--sec-pad) * 1.5); }
 #invoicefast .shot img { display: block; width: 100%; height: auto; border-radius: var(--r-md);
   box-shadow: 0 1px 2px rgb(17 17 17 / .06), 0 12px 32px -8px rgb(17 17 17 / .18); }
 @media (max-width: 639px) { #invoicefast .stage > .shot { left: 16px; top: 24px; width: 760px; } }
-.if-facts { list-style: none; padding: 0; margin: var(--s-3) 0 0; }
+.if-facts { list-style: none; padding: 0; margin: var(--s-6) 0 0; }
 .if-facts > li { padding-block: var(--s-3); border-bottom: 1px solid var(--line); }
 .if-facts > li:first-child { padding-top: 0; }
 
