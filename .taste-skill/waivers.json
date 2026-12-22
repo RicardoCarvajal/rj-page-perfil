@@ -1,0 +1,22 @@
+[
+  {
+    "check": "copy-headings",
+    "target": "Experiencia en tres empresas",
+    "reason": "the heading noun list is English only; the Spanish headings name things: experiencia, proyectos, referencias, formaci\u00f3n, contacto"
+  },
+  {
+    "check": "text-only",
+    "target": "Referencias de compa\u00f1eros",
+    "reason": "the three recommendations are real LinkedIn quotes; their authors' portraits are not ours to publish, so initials stand in"
+  },
+  {
+    "check": "no-visual",
+    "target": "Cursos de Platzi",
+    "reason": "a dated list of courses; there are no course images or photographs to show, and both of Ricardo's photographs are used above"
+  },
+  {
+    "check": "no-visual",
+    "target": "Formaci\u00f3n y certificaciones",
+    "reason": "on a phone the AWS badge is the section's picture at the column width; the two-screen list of certificates around it is the content"
+  }
+]

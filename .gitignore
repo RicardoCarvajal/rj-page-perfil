@@ -1,0 +1,16 @@
+# originales: la foto trae coordenadas GPS y el CV trae el teléfono
+20261219_155739.jpg
+IMG-20261219-WA0027.jpg
+aws-certified-ai-practitioner_2.png
+*.pdf
+# capturas y perfiles de Chrome de los chequeos
+shots/
+.taste-skill/chrome-*
+.taste-skill/consistency/
+.taste-skill/gate/
+.impeccable/
+node_modules/
+dist/
+# herramientas locales y archivos generados
+.claude/
+*.tsbuildinfo

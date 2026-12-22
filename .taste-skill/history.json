@@ -1,0 +1,25 @@
+{
+ "palettes": [
+  "white-link-blue"
+ ],
+ "types": [
+  "host"
+ ],
+ "dealt": [
+  "host",
+  "besley",
+  "figtree"
+ ],
+ "moments": [
+  {
+   "id": "photo-chapters",
+   "at": "2026-12-22T08:03:42.803Z",
+   "seed": "9b8b5947"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-12-22T08:03:42.803Z",
+   "seed": "9b8b5947"
+  }
+ ]
+}

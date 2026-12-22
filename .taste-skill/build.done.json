@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "desarrollador de software y líder técnico",
+ "primary": "Escríbeme",
+ "rounds": 3,
+ "start": "2026-12-22T08:03:37.946Z",
+ "by": "gate.mjs --start"
+}

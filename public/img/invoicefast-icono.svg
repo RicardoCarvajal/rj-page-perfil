@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>InvoiceFast</title>
+  <rect width="64" height="64" rx="15" fill="#037d58"/>
+  <path fill="#fff" d="M15 13a4 4 0 0 1 4-4h26a4 4 0 0 1 4 4v42l-5.67-5-5.66 5L32 50l-5.67 5-5.66-5L15 55z"/>
+  <path fill="#037d58" d="M35.5 14 22.5 32.5h8L28 45l13.5-18.5h-8.5z"/>
+</svg>
